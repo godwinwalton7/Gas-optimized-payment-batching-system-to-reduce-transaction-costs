@@ -50,7 +50,6 @@
   { user: principal }
   { balance: uint }
 )
-
 ;; Pending payments per user per batch
 (define-map user-batch-payments
   { user: principal, batch-id: uint }
