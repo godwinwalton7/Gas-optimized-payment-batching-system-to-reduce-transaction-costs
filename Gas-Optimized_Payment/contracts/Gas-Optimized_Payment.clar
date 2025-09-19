@@ -214,7 +214,6 @@
     (err u101)
   ))
 )
-
 ;; Increment cycle counter (alternative to block height)
 (define-public (increment-cycle)
   (begin
