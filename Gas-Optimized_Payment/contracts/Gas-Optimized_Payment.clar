@@ -494,7 +494,6 @@
 (define-private (process-payment-49 (batch-id uint))
   (process-indexed-payment batch-id u49)
 )
-
 ;; Core payment processing logic - no interdependence
 (define-private (process-indexed-payment (batch-id uint) (payment-index uint))
   (match (map-get? batch-payments { batch-id: batch-id, payment-index: payment-index })
