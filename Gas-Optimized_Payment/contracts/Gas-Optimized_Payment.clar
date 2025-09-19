@@ -514,7 +514,6 @@
     (ok true)
   )
 )
-
 ;; Authorize batch operator
 (define-public (authorize-operator (operator principal))
   (if (is-eq tx-sender contract-owner)
