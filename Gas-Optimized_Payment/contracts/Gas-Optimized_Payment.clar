@@ -294,7 +294,6 @@
     (err u103)
   ))
 )
-
 ;; Individual payment processing functions (no interdependence)
 (define-private (process-payment-0 (batch-id uint))
   (process-indexed-payment batch-id u0)
