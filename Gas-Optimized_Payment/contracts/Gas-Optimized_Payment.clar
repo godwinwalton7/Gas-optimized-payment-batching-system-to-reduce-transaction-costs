@@ -524,7 +524,6 @@
     (err u100)
   )
 )
-
 ;; Revoke batch operator
 (define-public (revoke-operator (operator principal))
   (if (is-eq tx-sender contract-owner)
