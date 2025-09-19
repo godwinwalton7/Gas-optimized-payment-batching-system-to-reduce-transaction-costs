@@ -147,7 +147,6 @@
     (err u101)
   ))
 )
-
 ;; Withdraw unused funds
 (define-public (withdraw (amount uint))
   (let (
