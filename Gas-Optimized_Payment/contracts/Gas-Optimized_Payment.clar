@@ -558,7 +558,6 @@
     (err u100)
   )
 )
-
 ;; Collect accumulated fees
 (define-public (collect-fees (batch-id uint))
   (let (
