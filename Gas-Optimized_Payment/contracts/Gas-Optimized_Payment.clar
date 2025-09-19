@@ -221,7 +221,6 @@
     (ok (var-get cycle-counter))
   )
 )
-
 ;; Process a ready batch - simplified approach without recursion
 (define-public (process-batch (batch-id uint))
   (let (
