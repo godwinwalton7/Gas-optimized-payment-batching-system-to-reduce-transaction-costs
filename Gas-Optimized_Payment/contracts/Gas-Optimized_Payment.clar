@@ -162,7 +162,6 @@
     (err u102)
   ))
 )
-
 ;; Add payment to current batch
 (define-public (add-payment (recipient principal) (amount uint))
   (let (
