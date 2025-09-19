@@ -45,7 +45,6 @@
     processed: bool
   }
 )
-
 ;; User balances for batching
 (define-map user-balances
   { user: principal }
