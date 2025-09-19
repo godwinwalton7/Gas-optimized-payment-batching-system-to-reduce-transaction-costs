@@ -132,7 +132,6 @@
 )
 
 ;; Public functions
-
 ;; Deposit funds for batching
 (define-public (deposit (amount uint))
   (let (
